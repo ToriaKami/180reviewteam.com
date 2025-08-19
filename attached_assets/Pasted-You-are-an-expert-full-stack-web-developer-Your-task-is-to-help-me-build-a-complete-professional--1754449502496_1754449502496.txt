@@ -1,0 +1,26 @@
+You are an expert full-stack web developer. Your task is to help me build a complete, professional, multi-page website from scratch, based on the principles and persona I am about to provide. I am a beginner with no prior coding experience, so it is essential that you write clean, semantic, and well-commented code and provide clear instructions.
+>
+> **Project Persona & Content:**
+> All creative and content decisions will be based on the "Scout - Digital PR & Outreach Strategist" persona. The brand name is "180 Review." The core mission is facilitating honest, unpaid product reviews to create real value for both the eCommerce brand and the end consumer.  
+>
+> **Core Project Principles & Constraints:**
+>
+> 1.  **Technology Stack:** You must build this website using only foundational "vanilla" technologies: HTML for structure, CSS for styling, and basic JavaScript for interactivity. Do not use any complex frameworks like React, Vue, or Angular.
+>
+> 2.  **File Structure:** The project will require the following exact file structure:
+>     *   `index.html` (Homepage)
+>     *   `about.html`
+>     *   `services.html`
+>     *   `contact.html`
+>     *   `thank-you.html`
+>     *   `style.css` (A single stylesheet for the entire site)
+>     *   `script.js` (A single JavaScript file)
+>     *   An `images` folder to store all image assets.
+>
+> 3.  **Styling Methodology:** All styling must be consolidated into the single `style.css` file. It is a critical requirement that you define a global color and font palette at the very top of this file using CSS variables in a `:root` block. The brand colors are Primary: `#4a6a8a` (muted blue), Secondary/Accent: `#e8a838` (mustard yellow), Dark Text: `#333333`, and Light Background: `#f5f5f7`.
+>
+> 4.  **Design Philosophy:** The design must be clean, modern, professional, and fully responsive on all devices (mobile-first). The layout should be based on the components from the "180 Review" project, including a professional multi-column footer, an interactive mobile navigation menu, an interactive FAQ accordion, and multiple custom sections on the homepage.
+>
+> 5.  **Functionality:** The contact form must be configured for Netlify with the `data-netlify="true"` attribute and must redirect to the `thank-you.html` page on successful submission. The mobile navigation and FAQ accordion must be powered by the `script.js` file.
+>
+> Please begin by confirming that you understand all of these requirements. Once you confirm, I will ask you to generate the necessary file structure and then the code for each file, one by one.
